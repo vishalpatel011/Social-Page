@@ -1,158 +1,85 @@
-# IndiaBuys User Manager
+# IndiaBuys User Manager 🚀
 
-A full-stack user management application with follow/unfollow functionality, built with React and Express.js.
+A modern full-stack social media application with user profiles and follow/unfollow functionality.
 
-## 🚀 Features
+## ✨ Features
 
-- ✨ Create, Read, Update, Delete (CRUD) user profiles
-- 👥 Follow/Unfollow users functionality
-- 📸 Profile photo upload with base64 storage
+- 👤 Create, edit, and delete user profiles
+- 👥 Follow/Unfollow users
+- 📸 Profile photo upload
 - 📊 Real-time follower/following counts
-- 🎨 Modern UI with Tailwind CSS (Blue & Sky theme)
-- 🔥 Firebase integration for file uploads
-- 💾 MySQL database with Knex.js ORM
+- 🎨 Beautiful UI with Blue & Sky theme
+
+## � Screenshots
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Edit Profile
+![Edit Profile](screenshots/edit-profile.png)
 
 ## 🛠️ Tech Stack
 
-### Frontend
-- **React** 19.2.0 - UI framework
-- **React Router** 7.9.4 - Navigation
-- **Tailwind CSS** 3.x - Styling
-- **Axios** 1.12.2 - HTTP client
-- **Lucide React** - Icons
-- **Firebase** 12.4.0 - File uploads
+**Frontend:** React, Tailwind CSS, Axios, Firebase  
+**Backend:** Express.js, MySQL, Knex.js
 
-### Backend
-- **Express.js** - Node.js web framework
-- **MySQL** - Database
-- **Knex.js** - SQL query builder
-- **CORS** - Cross-origin resource sharing
+## � Quick Start
 
-## 📦 Installation
+### 1. Backend Setup
+```bash
+cd user-manager-backend
+npm install
+npx knex migrate:latest
+node index.js
+```
 
-### Prerequisites
-- Node.js (v14 or higher)
-- MySQL server
-- npm or yarn
+### 2. Frontend Setup
+```bash
+cd user-manager-frontend
+npm install
+npm start
+```
 
-### Setup
+### 3. Database Configuration
+Update `user-manager-backend/knexfile.js` with your MySQL credentials:
+```javascript
+connection: {
+  host: 'localhost',
+  user: 'root',
+  password: 'your_password',
+  database: 'user_manager'
+}
+```
 
-1. **Clone the repository**
-   ```bash
-   git clone <your-repo-url>
-   cd IndiaBuys-Assessment
-   ```
+## 📦 What's Included
 
-2. **Backend Setup**
-   ```bash
-   cd user-manager-backend
-   npm install
-   ```
-
-   Create a MySQL database and update `knexfile.js` with your credentials:
-   ```javascript
-   {
-     client: 'mysql2',
-     connection: {
-       host: 'localhost',
-       user: 'root',
-       password: 'your_password',
-       database: 'user_manager'
-     }
-   }
-   ```
-
-   Run migrations:
-   ```bash
-   npx knex migrate:latest
-   ```
-
-   Start the backend server:
-   ```bash
-   node index.js
-   ```
-   Server runs on `http://localhost:4000`
-
-3. **Frontend Setup**
-   ```bash
-   cd user-manager-frontend
-   npm install
-   npm start
-   ```
-   App runs on `http://localhost:3000`
+- ✅ User CRUD operations
+- ✅ Follow/Unfollow system
+- ✅ Profile photo uploads
+- ✅ Responsive design
+- ✅ Modern UI components
 
 ## 🎯 Usage
 
-1. **Create Users**: Click "Create User" button to add new profiles
-2. **Switch Profiles**: Use dropdown to select active user
-3. **Follow/Unfollow**: Click heart button to follow/unfollow other users
-4. **Edit Profile**: Click "Edit My Profile" or edit button on user cards
-5. **Delete Users**: Click delete button with confirmation
+1. Click **"Create User"** to add profiles
+2. Select active user from dropdown
+3. Click ❤️ to follow/unfollow users
+4. Click **"Edit My Profile"** to update your info
+5. Use 🗑️ button to delete profiles
 
-## 📁 Project Structure
+## � API Endpoints
 
-```
-IndiaBuys-Assessment/
-├── user-manager-backend/
-│   ├── index.js              # Express server
-│   ├── knexfile.js           # Database configuration
-│   ├── package.json
-│   └── migrations/           # Database migrations
-│       └── 20251016125722_create_users_and_follows_tables.js
-│
-└── user-manager-frontend/
-    ├── public/
-    ├── src/
-    │   ├── App.js            # Main app component
-    │   ├── index.js          # Entry point
-    │   ├── index.css         # Tailwind imports
-    │   ├── api/
-    │   │   └── config.js     # API configuration
-    │   ├── firebase/
-    │   │   └── config.js     # Firebase setup
-    │   └── pages/
-    │       ├── DashboardPage.js    # Main dashboard
-    │       ├── CreateUserPage.js   # User creation
-    │       └── EditUserPage.js     # User editing
-    ├── tailwind.config.js
-    ├── postcss.config.js
-    └── package.json
-```
-
-## 🎨 UI Design
-
-- **Color Palette**: White, Sky Blue, Blue
-- **Glassmorphism**: Modern glass-like cards with backdrop blur
-- **Responsive**: Mobile-first design approach
-- **Animations**: Smooth hover effects and transitions
-
-## 🔌 API Endpoints
-
-### Users
-- `GET /users` - Get all users with follower counts
-- `GET /users/:id` - Get single user
-- `POST /users` - Create new user
+- `GET /users` - List all users
+- `POST /users` - Create user
 - `PUT /users/:id` - Update user
 - `DELETE /users/:id` - Delete user
+- `POST /users/:userId/follow` - Follow user
+- `DELETE /users/:userId/follow` - Unfollow user
 
-### Following
-- `POST /users/:userId/follow` - Follow a user
-- `DELETE /users/:userId/follow` - Unfollow a user
-- `GET /users/:userId/following-ids` - Get list of followed user IDs
+## ‍💻 Author
 
-## 🐛 Known Issues
-
-- Profile photos stored as base64 in database (use MEDIUMTEXT column)
-- Some ESLint warnings for unused variables
-
-## 📝 License
-
-This project is created for IndiaBuys Assessment.
-
-## 👨‍💻 Author
-
-Your Name
+Vishal Patel
 
 ---
 
-**Note**: Make sure to update Firebase configuration and MySQL credentials before running the application.
+⭐ Star this repo if you find it helpful!
