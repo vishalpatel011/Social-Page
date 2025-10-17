@@ -10,13 +10,13 @@ A modern full-stack social media application with user profiles and follow/unfol
 - 📊 Real-time follower/following counts
 - 🎨 Beautiful UI with Blue & Sky theme
 
-## � Screenshots
+## 📸 Screenshots
 
 ### Dashboard
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](screenshots/Screenshot%202025-10-17%20202144.png)
 
 ### Edit Profile
-![Edit Profile](screenshots/edit-profile.png)
+![Edit Profile](screenshots/Screenshot%202025-10-17%20202110.png)
 
 ## 🛠️ Tech Stack
 
